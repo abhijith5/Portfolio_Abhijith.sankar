@@ -1,0 +1,27 @@
+{
+    "name": "Abhijith Sankar",
+    "role": "Frontend Engineer & AI Developer",
+    "tagline": "From Pixels to Intelligence — Building Interfaces That Think",
+    "experience": "6+ years experience, currently Technology Lead at Infosys",
+    "skills": [
+        "React",
+        "Node.js",
+        "RAG",
+        "LLM Integration",
+        "MongoDB"
+    ],
+    "about": "I build scalable, high-performance interfaces and integrate AI to make applications smarter. I enjoy turning complex problems into clean, user-friendly solutions.",
+    "passion": "Passionate about crafting intuitive user experiences and exploring how AI can transform everyday applications into intelligent systems.",
+    "vision": "Focused on building AI-driven products, agent-based systems, and next-generation interfaces that are not just interactive—but adaptive, personalized, and capable of thinking.",
+    "fun": "I turn coffee into clean UI and occasionally argue with bugs until they surrender ☕🐛",
+    "projects": [
+        {
+            "name": "Resto Bot",
+            "desc": "AI chatbot for restaurant queries and reservations"
+        },
+        {
+            "name": "DocuMind AI",
+            "desc": "RAG-based system to query uploaded documents"
+        }
+    ]
+}
